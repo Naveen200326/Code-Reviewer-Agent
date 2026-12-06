@@ -1,5 +1,4 @@
 # Code-Reviewer-Agent
-# Code-Reviewer-Agent
 An AI-powered code review assistant that combines static code analysis, style checking, and Large Language Model (LLM) orchestration to provide clear, actionable feedback on your code.
 
 #Overview
