@@ -14,22 +14,6 @@ LLM Orchestration: Uses LangChain (llm/langchain_integration.py and llm/orchestr
 
 Modular Architecture: Easily extensible design for adding new language reviewers, linters, or custom AI agents.
 
-#Project Structure
-
-code_reviewer_agent/
-├── agents/
-│   └── style_agent.py            # Style and best-practices checking agent
-├── llm/
-│   ├── langchain_integration.py  # LangChain and LLM client configuration
-│   └── orchestrator.py           # Orchestrates agents and compiles final reviews
-├── reviewers/
-│   └── static_reviewer.py        # Static analysis and bug detection module
-├── app.py                        # Main application entry point
-├── requirements.txt              # Python package dependencies
-├── .gitignore                    # Git ignore rules
-└── README.md                     # Project documentation
-
-
 #Prerequisites
 
 Python 3.9 or higher
