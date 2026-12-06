@@ -2,7 +2,6 @@
 An AI-powered code review assistant that combines static code analysis, style checking, and Large Language Model (LLM) orchestration to provide clear, actionable feedback on your code.
 
 #Overview
-
 Code Reviewer Agent streamlines the code review process by running specialized review modules—such as static bug analysis and style checking—and synthesizing their findings through an LLM orchestrator. It helps developers catch issues early, enforce clean coding standards, and improve overall maintainability.
 
 #Key Features
